@@ -1,8 +1,8 @@
 export default function Home() {
   const tiktokersFavorit = [
-    "Khadija Mbowe (@khadijambowe)",
-    "Zach King (@zachking)",
-    "Bella Poarch (@bellapoarch)"
+    "Jaden (@jaden bahtera)",
+    "aya (@ayaa)",
+    "putri (@putri)"
   ]
 
   return (
